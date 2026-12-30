@@ -100,16 +100,16 @@ h1 em{font-style:normal;color:var(--cherry)}
 @media (max-height:700px) and (max-width:899px){.hint{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-</head>
+<link rel="stylesheet" href="type.css"><style>body,button,input,select,textarea{font-family:"Be Vietnam Pro",sans-serif!important}</style><style>@media(max-width:360px){.card{grid-template-columns:66px minmax(0,1fr);gap:6px}.ph{width:66px;height:66px}.pr{flex-wrap:wrap}.ex strong{font-size:20px}.og b{font-size:12px}.toggle button{font-size:14px}.ex{margin-left:auto}}</style></head>
 <body>
 <div class="bar"><span>Vincom Metropolis · Demo 12–24/12/2026</span><span class="ended">Đã kết thúc</span></div>
 <main class="wrap">
  <div class="head">
   <div>
    <h1>Có voucher <em>50K</em>, ăn gì?</h1>
-   <p class="assume">Giả định: hóa đơn CGV 300K hợp lệ đã nhận <b>1 voucher 50K</b>. Chỉ dùng <b>1 voucher cho cả hóa đơn</b>; chọn 1 trong 3 phương án.</p>
+   <p class="assume">Giả định: hóa đơn CGV 300K hợp lệ đã nhận <b>1 voucher 50K</b>. Mỗi phương án trừ một phiếu cho cả hóa đơn.</p>
   </div>
-  <div class="toggle" role="radiogroup" aria-label="Số phần"><button type="button" role="radio" data-m="1" aria-checked="true">Một mình</button><button type="button" role="radio" data-m="3" aria-checked="false">Cả ba</button></div>
+  <div class="toggle" role="radiogroup" aria-label="Số phần"><button type="button" role="radio" data-m="1" aria-checked="true">Một mình</button><button type="button" role="radio" data-m="3" aria-checked="false">Nhóm 3 người</button></div>
  </div>
  <div class="list" id="list" aria-live="polite"></div>
  <div class="foot"><p><b>Giá beFood tham khảo, chưa xác nhận quán nhận voucher.</b> Hỏi tại quầy. Chỉ minh họa, không có nút đổi voucher.</p><button type="button" class="cond" id="condB">Điều kiện</button></div>
@@ -183,3 +183,4 @@ render();
 </script>
 </body>
 </html>
+
